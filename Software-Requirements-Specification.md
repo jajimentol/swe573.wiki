@@ -16,7 +16,7 @@ The project will enable users to search and tag scientific documents from PubMed
 ## Questions to be asked to the client
 ### Who requirements questions
 - Who can tag documents? Specific users or all?
-- Who can read documents? Any verified/login method required?
+- Who can read documents? Any verified/login method required, if so what type of?
 - Who will confirm if the tagging is correct or not?
 
 ### What requirements questions
@@ -33,5 +33,6 @@ The project will enable users to search and tag scientific documents from PubMed
 - Can the users see their search history?
 - Can users create new semantic tags, or do they need to use existing ones?
 - Which documents shall the users get informed?
+- Should there be filtering options? Only authors, only titles etc.?
 
 ## Feedback after discussion with the client
