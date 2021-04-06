@@ -1,5 +1,5 @@
 # Git as a version management system
-======
+
 
 ## Git is a software tracking system, that shows the life of a software, from the very beginning to the very end.
 The main purpose is to keep track of all changes by labeling every change with related keywords and dates, so that in perspect of others (or in the future),
