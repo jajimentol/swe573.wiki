@@ -11,7 +11,6 @@ The project will enable users to search and tag scientific documents from PubMed
 - Search shall be made regarding title, abstract, authors and keywords.
 - An empty state shall be presented if no results are available.
 - Entrez shall be used for searching action.
-- WikiData URLs shall be included in document information.
 - Typos shall be corrected using a dictionary API.
 - Users shall get informed for new updates.
 
