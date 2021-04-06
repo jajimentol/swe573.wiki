@@ -7,7 +7,6 @@
 - Search shall be made regarding title, abstract, authors and keywords.
 - An empty state shall be presented if no results are available.
 - WikiData queries shall be used for the search system.
-- 
 
 ## Questions to be asked to the client
 ### Who requirements questions
@@ -18,11 +17,13 @@
 ### What requirements questions
 - What shall search results include? Author, abstract, date?
 - What shall be the ordering of the search results?
+- What does success look like from the end-user perspective?
 
 ### How requirements questions
 - Can users read the document, if so how? Through directing to wiki page, or in the application?
 
 ### Other questions
 - Can the users see their search history?
+- Can users create new semantic tags, or do they need to use existing ones?
 
 ## Feedback after discussion with the client
