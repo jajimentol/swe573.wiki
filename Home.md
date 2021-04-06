@@ -1,0 +1,8 @@
+Welcome to the SWE573 wiki!
+
+This is a GitHub repository for SWE573 course. You may find any assignments and projects below.
+
+
+
+# Week 1
+### `Research on Git`
