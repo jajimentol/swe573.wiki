@@ -11,7 +11,7 @@ The project will enable users to search and tag scientific documents from PubMed
 - An empty state shall be presented if no results are available.
 - WikiData queries shall be used for the search system.
 - Typos shall be corrected using a dictionary API.
-- Users shall mark documents as favorites, in order to get informed for new updates.
+- Users shall get informed for new updates.
 
 ## Questions to be asked to the client
 ### Who requirements questions
@@ -20,17 +20,18 @@ The project will enable users to search and tag scientific documents from PubMed
 - Who will confirm if the tagging is correct or not?
 
 ### What requirements questions
-- What shall search results include? Author, abstract, date?
-- What shall be the ordering of the search results?
+- What shall search results include exactly? Author, abstract, date?
+- What shall be the ordering criteria of the search results?
 - What does success look like from the end-user perspective?
 - What platforms should system support? Mobile, browser, desktop?
 
 ### How requirements questions
 - Can users read the document, if so how? Through directing to wiki page, or in the application?
-- How shall the users get informed?
+- How shall the users get informed? Push notifications, in-system notifications?
 
 ### Other questions
 - Can the users see their search history?
 - Can users create new semantic tags, or do they need to use existing ones?
+- Which documents shall the users get informed?
 
 ## Feedback after discussion with the client
