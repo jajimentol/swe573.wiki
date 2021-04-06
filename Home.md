@@ -5,4 +5,4 @@ This is a GitHub repository for SWE573 course. You may find any assignments and 
 
 
 # Week 1
-### `Research on Git`
+### [Research on Git](https://github.com/jajimentol/swe573/wiki/Research-on-Git)
