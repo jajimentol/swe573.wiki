@@ -1,4 +1,5 @@
 # Project Description
+Scientific documents embody knowledge across time, disciplines, and regions. Authors refer to the same concepts with alternative terminology and have different styles of writing. It is important to be able to extract information from repositories of documents to aggregate and search information from various perspectives. This project concerns extracting information from scientific documents in Medical Domain. These documents will be processed to identify domain- specific concepts such as those that relate to anatomy, disease, and patients.
 The project will enable users to search and tag scientific documents from PubMed.
 
 ## Requirements that can be identified from the project description
