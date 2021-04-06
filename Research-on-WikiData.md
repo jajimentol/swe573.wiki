@@ -6,14 +6,21 @@ The information gathered are also available, as more readable content, in Wikipe
 
 Wikidata offers a wide range of general data about our universe as well as links to other databases.It can be edited by anyone and is maintained by Wikidata's editor community.
 
-To use a Wikidata query, one may simply change the example code below with correct ids, marked with "%";
+To use a Wikidata query for Pokemons, one may simply copy/paste the example code below.
 
-`SELECT ?item ?itemLabel WHERE {
-  ?item wdt:% wd:%. SERVICE wikibase:label { 
-    bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". 
-  } 
-}`
+`SELECT DISTINCT ?pokemon ?pokemonLabel ?pokedexNumber
+WHERE
+{
+    ?pokemon wdt:P31/wdt:P279* wd:Q3966183 .
+    ?pokemon p:P1685 ?statement.
+    ?statement ps:P1685 ?pokedexNumber;
+              pq:P972 wd:Q20005020.
+    FILTER (! wikibase:isSomeValue(?pokedexNumber) )
+    SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en" }
+}
+ORDER BY (?pokedexNumber)`
 
 =====
 
 As being a database model, `SELECT WHERE` is used to find any kind of information within the knowledge base.
+
