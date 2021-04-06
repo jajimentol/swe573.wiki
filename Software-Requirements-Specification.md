@@ -9,7 +9,8 @@ The project will enable users to search and tag scientific documents from PubMed
 - Multi-word search terms shall be searched together, not with separations.
 - Search shall be made regarding title, abstract, authors and keywords.
 - An empty state shall be presented if no results are available.
-- WikiData queries shall be used for the search system.
+- Entrez shall be used for searching action.
+- WikiData URLs shall be included in document information.
 - Typos shall be corrected using a dictionary API.
 - Users shall get informed for new updates.
 
