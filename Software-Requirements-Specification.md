@@ -12,7 +12,7 @@ The project will enable users to search and tag scientific documents from PubMed
 - An empty state shall be presented if no results are available.
 - Entrez shall be used for searching action.
 - Typos shall be corrected using a dictionary API.
-- Users shall get informed for new updates.
+- Users shall get informed for new updates on documents.
 
 ## Questions to be asked to the client
 ### Who requirements questions
