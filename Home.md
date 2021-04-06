@@ -9,4 +9,4 @@ This is a GitHub repository for SWE573 course. You may find any assignments and 
 ### [Research on WikiData APIs](https://github.com/jajimentol/swe573/wiki/Research-on-WikiData)
 
 # Week 2 - Requirements Elicitation
-### [Software Requirements Specification](https://github.com/jajimentol/swe573/wiki/Software-Requirements-Specification/_edit)
+### [Software Requirements Specification](https://github.com/jajimentol/swe573/wiki/Software-Requirements-Specification)
