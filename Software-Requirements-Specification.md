@@ -37,3 +37,9 @@ The project will enable users to search and tag scientific documents from PubMed
 - Should there be filtering options? Only authors, only titles etc.?
 
 ## Feedback after discussion with the client
+
+***
+
+Task: Specify requirements and prepare questions
+Duration: 4 hours
+Type of work: Study, analyze and report
