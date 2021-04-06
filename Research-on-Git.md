@@ -12,5 +12,7 @@ The most useful advantage of git is, it makes large projects maintainable, scala
 ------------------- EFFORT TRACKING -------------------
 
 Task: Study and research git as a version management system
+
 Duration: 1 hour 30 minutes
+
 Type of work: Research, report, test and study
