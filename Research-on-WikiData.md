@@ -13,3 +13,7 @@ To use a Wikidata query, one may simply change the example code below with corre
     bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". 
   } 
 }`
+
+=====
+
+As being a database model, `SELECT WHERE` is used to find any kind of information within the knowledge base.
