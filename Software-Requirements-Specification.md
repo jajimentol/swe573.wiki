@@ -7,6 +7,8 @@
 - Search shall be made regarding title, abstract, authors and keywords.
 - An empty state shall be presented if no results are available.
 - WikiData queries shall be used for the search system.
+- Typos shall be corrected using a dictionary API.
+- Users shall mark documents as favorites, in order to get informed for new updates.
 
 ## Questions to be asked to the client
 ### Who requirements questions
@@ -18,9 +20,11 @@
 - What shall search results include? Author, abstract, date?
 - What shall be the ordering of the search results?
 - What does success look like from the end-user perspective?
+- What platforms should system support? Mobile, browser, desktop?
 
 ### How requirements questions
 - Can users read the document, if so how? Through directing to wiki page, or in the application?
+- How shall the users get informed?
 
 ### Other questions
 - Can the users see their search history?
