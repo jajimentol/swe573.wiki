@@ -11,7 +11,6 @@ The project will enable users to search and tag scientific documents from PubMed
 - Search shall be made regarding title, abstract, authors and keywords.
 - An empty state shall be presented if no results are available.
 - Entrez shall be used for searching action.
-- Typos shall be corrected using a dictionary API.
 - Users shall get informed for new updates on documents.
 
 ## Questions to be asked to the client
@@ -25,6 +24,7 @@ The project will enable users to search and tag scientific documents from PubMed
 - What shall be the ordering criteria of the search results? Date, popularity, some other KPI?
 - What does success look like from the end-user perspective?
 - What platforms should system support? Mobile, browser, desktop?
+- What shall happen when user submits a typo? Provide a correct form, or give an error?
 
 ### How requirements questions
 - Can users read the document, if so how? Through directing to wiki page, or in the application?
