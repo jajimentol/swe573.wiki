@@ -1,3 +1,6 @@
+# Project Description
+The project will enable users to search and tag scientific documents from PubMed.
+
 ## Requirements that can be identified from the project description
 - Users shall be able to search documents from PubMed.
 - Users shall be able to tag documents from PubMed.
