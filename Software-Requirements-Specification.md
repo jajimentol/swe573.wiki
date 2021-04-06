@@ -3,12 +3,16 @@
 - Users shall be able to tag documents from PubMed.
 - Documents shall be associated with URLs from WikiData.
 - Multi-word search terms shall be possible.
+- Multi-word search terms shall be searched together, not with separations.
 - Search shall be made regarding title, abstract, authors and keywords.
+- An empty state shall be presented if no results are available.
+- WikiData queries shall be used for the search system.
+- 
 
 ## Questions to be asked to the client
 ### Who requirements questions
 - Who can tag documents? Specific users or all?
-- Who can read documents? Any login/verified login method required?
+- Who can read documents? Any verified/login method required?
 - Who will confirm if the tagging is correct or not?
 
 ### What requirements questions
@@ -18,5 +22,7 @@
 ### How requirements questions
 - Can users read the document, if so how? Through directing to wiki page, or in the application?
 
+### Other questions
+- Can the users see their search history?
 
 ## Feedback after discussion with the client
