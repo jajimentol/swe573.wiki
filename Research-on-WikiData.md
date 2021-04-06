@@ -24,3 +24,10 @@ ORDER BY (?pokedexNumber)`
 
 As being a database model, `SELECT WHERE` is used to find any kind of information within the knowledge base.
 
+The "?" marked variables ?pokemon, ?pokemonLabel and ?pokedexNumber, means that we want to see the results with these format.
+
+The example code inside the `WHERE` logic, includes some unique ids, which is used inside WikiData queries to find the results in the knowledge base.
+
+The end code `ORDER BY (?pokedexNumber)` , orders the results regarding the pokedex number of the pokemons.
+
+
