@@ -22,7 +22,7 @@ The project will enable users to search and tag scientific documents from PubMed
 
 ### What requirements questions
 - What shall search results include exactly? Author, abstract, date?
-- What shall be the ordering criteria of the search results?
+- What shall be the ordering criteria of the search results? Date, popularity, some other KPI?
 - What does success look like from the end-user perspective?
 - What platforms should system support? Mobile, browser, desktop?
 
