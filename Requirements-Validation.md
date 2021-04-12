@@ -7,7 +7,7 @@
 - Search results include some documents related to "muscle", and advices **"did you mean _muscle fatigues_?"** at the top.
 - The user **realizes that there is a typo**, and **searches again with the corrected string**.
 - **"Muscle fatigues" realted search results are presented to the user.**
-- The user **selects** a few of the documents, and _starts gathering information._
+- The user **selects** a few of the documents, and **_starts gathering information_**.
 
 Persona: An active user, who searches for documents
 Preconditions: Registered user, knows how to search, have experience within the application
