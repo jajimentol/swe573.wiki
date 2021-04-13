@@ -21,15 +21,15 @@
 
 ## Scenario 2 - Document labeling with a tag
 
-- A newly registered used, wants to try out the tag labeling feature of the application.
-- The user searches for the string "muscle fiber structure".
-- Search results are presented to the user.
-- The user selects a document from the results.
-- Application routes the user to the document info.
-- The user identifies that each muscle fiber is a single cylindrical muscle cell.
-- The user decides to tag the document with "cylindrical muscle cell", uses the "Add Tag" feature.
-- The user saves the tag.
-- The user searches for the string "muscle fiber structure" again, to see if the tag is saved and highlighted.
+- A **newly registered used**, wants to **try out the tag labeling** feature of the application.
+- The user **searches** for the string "_muscle fiber structure_".
+- Search **results are presented** to the user.
+- The user **selects a document** from the results.
+- Application **routes** the user to the document info.
+- The user identifies that _each muscle fiber_ is a single _cylindrical muscle cell_.
+- The user **decides to tag** the document with "_cylindrical muscle cell_", **uses the "Add Tag" feature**.
+- The user **saves** the tag.
+- The user **searches** for the string "_muscle fiber structure_" again, **to see if the tag is saved and highlighted**.
 ***
 * Persona: A newly registered user, wants to try tag labeling
 * Preconditions: Registered user, no experience within the application
