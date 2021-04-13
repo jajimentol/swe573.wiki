@@ -1,7 +1,7 @@
 # Scenarios
 
 ## Scenario 1 - Searching with typo
-- **An active user**, who uses the application weekly, **_wants to search for scientific documents_** on a specific subject, **"muscle fatigues"**.
+- **An active user**, Anıl who uses the application weekly, **_wants to search for scientific documents_** on a specific subject, **"muscle fatigues"**.
 - **The user** is a registered user, **automatically logs in** when the application is opened.
 - The user enters the string **"muscle fatiges"**, which **includes a _typo_**, to the search field.
 - Search results include an advice **"did you mean _muscle fatigues_?"** at the top.
