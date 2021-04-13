@@ -47,11 +47,11 @@
 
 ## Scenario 3 - Search for previously tagged documents
 
-- An active user, who tagged some documents before, wants to search for the tag itself to access to the documents
-- The user enters the search screen.
-- Previously used tags are automatically ordered horizontally below the search bar.
-- The user selects a tag from the list.
-- The search results with the labeled tag are presented.
+- An **active user**, who **tagged some documents before**, wants to **search for the tag itself** to access to the documents
+- The user **enters the search screen**.
+- Previously **used tags are automatically ordered horizontally** below the search bar.
+- The user **selects a tag** from the list.
+- The **search results with the labeled tag are presented**.
 ***
 * Persona: An active user, wants to search for used tags
 * Preconditions: Registered user, have experience within the application, used tagging feature before
