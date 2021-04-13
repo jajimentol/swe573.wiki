@@ -10,3 +10,5 @@ This is a GitHub repository for SWE573 course. You may find any assignments and 
 
 # Week 2 - Requirements Elicitation
 ### [Software Requirements Specification](https://github.com/jajimentol/swe573/wiki/Software-Requirements-Specification)
+
+# Week 3 - Requirements Validation
