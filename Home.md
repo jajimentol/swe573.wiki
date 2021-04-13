@@ -12,3 +12,5 @@ This is a GitHub repository for SWE573 course. You may find any assignments and 
 ### [Software Requirements Specification](https://github.com/jajimentol/swe573/wiki/Software-Requirements-Specification)
 
 # Week 3 - Requirements Validation
+### [Scenarios](https://github.com/jajimentol/swe573/wiki/Requirements-Validation)
+### [Scenario Mockups](https://github.com/jajimentol/swe573/wiki/Scenario-Mockups)
