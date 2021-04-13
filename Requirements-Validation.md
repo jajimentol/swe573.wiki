@@ -21,7 +21,7 @@
 
 ## Scenario 2 - Document labeling with a tag
 
-- A **newly registered used**, wants to **try out the tag labeling** feature of the application.
+- A **newly registered used**, Aydın wants to **try out the tag labeling** feature of the application.
 - The user **searches** for the string "_muscle fiber structure_".
 - Search **results are presented** to the user.
 - The user **selects a document** from the results.
