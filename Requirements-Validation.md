@@ -26,8 +26,8 @@
 - Search **results are presented** to the user.
 - The user **selects a document** from the results.
 - Application **routes** the user to the document info.
-- The user identifies that _each muscle fiber_ is a single _cylindrical muscle cell_.
-- The user **decides to tag** the document with "_cylindrical muscle cell_"
+- The user identifies keyword "_myofibrillar apparatus_"
+- The user **decides to tag** the document with "_myofibrillar apparatus_"
 - The user gets the URL link from Wikidata. 
 - The user **uses the "Add Tag" feature**.
 - The user **saves** the tag and the link.
