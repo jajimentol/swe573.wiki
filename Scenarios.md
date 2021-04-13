@@ -60,3 +60,7 @@
 2. case tagSearch(from previously used tag list)
 3. case results(find results with tags)
 * Acceptance criteria: The user shall see the documents with searched tag
+
+Task: Create 3 user scenarios
+Duration: 3 hours
+Type of work: Study, analyze and report
