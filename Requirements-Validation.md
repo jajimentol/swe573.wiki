@@ -44,3 +44,19 @@
 6. case search(searches again)
 7. case results(find results related to keywords, with updated tags)
 * Acceptance criteria: The document shall be updated with tag in results screen
+
+## Scenario 3 - Search for previously tagged documents
+
+- An active user, who tagged some documents before, wants to search for the tag itself to access to the documents
+- The user enters the search screen.
+- Previously used tags are automatically ordered horizontally below the search bar.
+- The user selects a tag from the list.
+- The search results with the labeled tag are presented.
+***
+* Persona: An active user, wants to search for used tags
+* Preconditions: Registered user, have experience within the application, used tagging feature before
+* Actions to achieve the desired goal:
+1. case authentication
+2. case tagSearch(from previously used tag list)
+3. case results(find results with tags)
+* Acceptance criteria: The user shall see the documents with searched tag
