@@ -19,3 +19,7 @@
 ![tags](https://i.hizliresim.com/x2zWG8.png)
 
 ![tag search](https://i.hizliresim.com/JuNoqB.png)
+
+Task: Create mockups for scenarios
+Duration: 1 hour
+Type of work: Design
