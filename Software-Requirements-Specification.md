@@ -36,8 +36,6 @@ The project will enable users to search and tag scientific documents from PubMed
 - Which documents shall the users get informed?
 - Should there be filtering options? Only authors, only titles etc.?
 
-## Feedback after discussion with the client
-
 ***
 
 Task: Specify requirements and prepare questions
