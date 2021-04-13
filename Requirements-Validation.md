@@ -4,9 +4,9 @@
 - **An active user**, who uses the application weekly, **_wants to search for scientific documents_** on a specific subject, **"muscle fatigues"**.
 - **The user** is a registered user, **automatically logs in** when the application is opened.
 - The user enters the string **"muscle fatiges"**, which **includes a _typo_**, to the search field.
-- Search results include some documents related to "muscle", and advices **"did you mean _muscle fatigues_?"** at the top.
+- Search results include an advice **"did you mean _muscle fatigues_?"** at the top.
 - The user **realizes that there is a typo**, and **searches again with the corrected string**.
-- **"Muscle fatigues" realted search results are presented to the user.**
+- **"Muscle fatigues" related search results are presented to the user.**
 - The user **selects** a few of the documents, and **_starts gathering information_**.
 ***
 * Persona: An active user, who searches for documents
