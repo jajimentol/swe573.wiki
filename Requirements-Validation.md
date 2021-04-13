@@ -27,7 +27,9 @@
 - The user **selects a document** from the results.
 - Application **routes** the user to the document info.
 - The user identifies that _each muscle fiber_ is a single _cylindrical muscle cell_.
-- The user **decides to tag** the document with "_cylindrical muscle cell_", **uses the "Add Tag" feature**.
+- The user **decides to tag** the document with "_cylindrical muscle cell_"
+- The user gets the URL link from Wikidata. 
+- The user **uses the "Add Tag" feature**.
 - The user **saves** the tag.
 - The user **searches** for the string "_muscle fiber structure_" again, **to see if the tag is saved and highlighted**.
 ***
