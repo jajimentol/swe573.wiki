@@ -47,7 +47,7 @@
 
 ## Scenario 3 - Search for previously tagged documents
 
-- An **active user**, who **tagged some documents before**, wants to **search for the tag itself** to access to the documents
+- An **active user**, Ahmet who **tagged some documents before**, wants to **search for the tag itself** to access to the documents
 - The user **enters the search screen**.
 - Previously **used tags are automatically ordered horizontally** below the search bar.
 - The user **selects a tag** from the list.
