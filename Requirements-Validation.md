@@ -30,7 +30,7 @@
 - The user **decides to tag** the document with "_cylindrical muscle cell_"
 - The user gets the URL link from Wikidata. 
 - The user **uses the "Add Tag" feature**.
-- The user **saves** the tag.
+- The user **saves** the tag and the link.
 - The user **searches** for the string "_muscle fiber structure_" again, **to see if the tag is saved and highlighted**.
 ***
 * Persona: A newly registered user, wants to try tag labeling
