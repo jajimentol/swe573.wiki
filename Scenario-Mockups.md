@@ -1,5 +1,5 @@
 # Scenario 1
 
-![advice view](https://ibb.co/6g26Vv7)
+![advice view](https://hizliresim.com/addSLs)
 
 ![corrected results](https://ibb.co/ByGyh49)
