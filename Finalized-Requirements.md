@@ -8,6 +8,7 @@ The project will enable users to search and tag scientific documents from PubMed
 * Activity: Every action that is made by users or admin.
 * Document: A single scientific article that includes an author, abstract, date and a publisher.
 * Entrez: A search engine, that allows users to search many discrete health sciences databases.
+* PubMed: A free resource supporting the search and retrieval of biomedical and life sciences literature with the aim of improving health, both globally and personally.
 * Activity Stream 2.0: A JSON syntax for describing Activity
 * Swagger: An interface description language for describing RESTful APIs expressed using JSON.
 * 7/24: 7 days a week / 24 hours a day.
