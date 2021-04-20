@@ -2,6 +2,16 @@
 Scientific documents embody knowledge across time, disciplines, and regions. Authors refer to the same concepts with alternative terminology and have different styles of writing. It is important to be able to extract information from repositories of documents to aggregate and search information from various perspectives. This project concerns extracting information from scientific documents in Medical Domain. These documents will be processed to identify domain- specific concepts such as those that relate to anatomy, disease, and patients.
 The project will enable users to search and tag scientific documents from PubMed.
 
+# Glossary
+* Admin: The master user, that can see, control and moderate everything.
+* User: A single person that uses the application and takes actions.
+* Activity: Every action that is made by users or admin.
+* Document: A single scientific article that includes an author, abstract, date and a publisher.
+* Entrez: A search engine, that allows users to search many discrete health sciences databases.
+* Activity Stream 2.0: A JSON syntax for describing Activity
+* Swagger: An interface description language for describing RESTful APIs expressed using JSON.
+* 7/24: 7 days a week / 24 hours a day.
+
 # Functional Requirements
 ## User Requirements
 ### Registration/Login Requirements
@@ -36,7 +46,7 @@ The project will enable users to search and tag scientific documents from PubMed
 1. Entrez shall be used for searching action.
 2. System shall log every document view.
 3. System shall reorder search results depending on logs.
-4. System shall log user activity in Activity Streams 2.0 format.
+4. System shall log user activity in Activity Stream 2.0 format.
 
 ## Admin Requirements
 1. Admin shall see all activities, ordered by the most recent.
