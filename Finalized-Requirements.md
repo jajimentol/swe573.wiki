@@ -46,28 +46,28 @@ The project will enable users to search and tag scientific documents from PubMed
 5. Admin shall be able to see activities of a single user.
 
 # Non-Functional Requirements
-##Accessibility
+## Accessibility
 1. The application shall be available in English, German and Spanish.
 2. The application shall be used from web browsers.
 3. The application shall be used from mobile browsers .
 
-##Maintainability
+## Maintainability
 1. The system shall store the data daily.
 2. The system shall be able to be restored with a stored data.
 3. The application shall be available 7/24.
 
-##Response time
+## Response time
 1. Any API call shall be finished at most 2 seconds.
 
-##Documentation
+## Documentation
 1. All API calls shall be documented using Swagger.
 
-##Deployment
+## Deployment
 1. Deployments shall be made in times where user activities are lowest.
 
-##Development environment
+## Development environment
 1. There shall be a development environment for the application.
 
-##Security
+## Security
 1. All password data shall be stored in hashed format.
 2. Information of users shall be stored properly regarding KVKK.
