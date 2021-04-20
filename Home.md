@@ -15,5 +15,7 @@ This is a GitHub repository for SWE573 course. You may find any assignments and 
 ### [Scenarios](https://github.com/jajimentol/swe573/wiki/Requirements-Validation)
 ### [Scenario Mockups](https://github.com/jajimentol/swe573/wiki/Scenario-Mockups)
 
-# Week 4 - Extending Requirements
+# Week 4 - Requirements Specification - Finalized
 ### [Finalized Requirements v1.0](https://github.com/jajimentol/swe573/wiki/Finalized-Requirements)
+### [Scenarios](https://github.com/jajimentol/swe573/wiki/Requirements-Validation)
+### [Scenario Mockups](https://github.com/jajimentol/swe573/wiki/Scenario-Mockups)
