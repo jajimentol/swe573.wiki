@@ -19,3 +19,6 @@ This is a GitHub repository for SWE573 course. You may find any assignments and 
 ### [Finalized Requirements v1.0](https://github.com/jajimentol/swe573/wiki/Finalized-Requirements)
 ### [Scenarios](https://github.com/jajimentol/swe573/wiki/Requirements-Validation)
 ### [Scenario Mockups](https://github.com/jajimentol/swe573/wiki/Scenario-Mockups)
+
+# Week 5 - Project Planning and Diagrams
+### [Project Plan & Diagrams](https://github.com/jajimentol/swe573/wiki/Project-Planning-and-Diagrams)
