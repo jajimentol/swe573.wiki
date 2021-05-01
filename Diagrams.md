@@ -2,7 +2,7 @@
 ![](https://i.resmim.net/i/SequenceDiagram-1.png)
 
 ## Class Diagram
-![](https://ibb.co/CBpvDpz.jpg)
+![](https://i.resimyukle.xyz/7BI4JR.png)
 
 ## Sequence Diagram
 ![](https://i.resmim.net/i/SequenceDiagram-1.png)
