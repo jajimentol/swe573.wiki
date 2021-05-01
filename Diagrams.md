@@ -1,2 +1,2 @@
 ## Use Case Diagram
-![](https://ibb.co/CBpvDpz.png)
+![](https://ibb.co/CBpvDpz.jpg)
