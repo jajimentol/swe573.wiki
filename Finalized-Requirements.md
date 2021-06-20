@@ -16,8 +16,8 @@ The project will enable users to search and tag scientific documents from PubMed
 # Functional Requirements
 ## 1. User Requirements
 ### 1.1 Registration/Login Requirements
-1.1.1 Users shall be able to register with a valid username.
-1.1.2 Password of a user shall contain only alphanumeric characters.
+#### 1.1.1 Users shall be able to register with a valid username.
+#### 1.1.2 Password of a user shall contain only alphanumeric characters.
 
 ### 1.2 Search Requirements
 1.2.1 Users shall be able to search documents from PubMed.
