@@ -32,11 +32,6 @@ The project will enable users to search and tag scientific documents from PubMed
 1.3.1 Users shall be able to tag documents.
 1.3.2 Users shall access the Wikidata URL when a document is tagged.
 
-## Activity Requirements
-1. Users shall be able to follow authors.
-2. Users shall be able to follow tags.
-3. Users shall get notified when there is a new activity on followed subject.
-
 ## 2. System Requirements
 2.1 Entrez shall be used for searching action.
 2.2 System shall log every document view.
@@ -50,30 +45,35 @@ The project will enable users to search and tag scientific documents from PubMed
 3.4 Admin shall be able to delete users.
 3.5 Admin shall be able to see activities of a single user.
 
-# 4. Non-Functional Requirements
-## 4.1 Accessibility
-4.1.1 The application shall be available in English, German and Spanish.
-4.1.2 The application shall be used from web browsers.
-4.1.3 The application shall be used from mobile browsers .
+## 4. Activity Requirements
+4.1 Users shall be able to follow authors.
+4.2 Users shall be able to follow tags.
+4.3 Users shall get notified when there is a new activity on followed subject.
 
-## 4.2 Maintainability
-4.2.1 The system shall store the data daily.
-4.2.2 The system shall be able to be restored with a stored data.
-4.2.3 The application shall be available 7/24.
+# 5. Non-Functional Requirements
+## 5.1 Accessibility
+5.1.1 The application shall be available in English, German and Spanish.
+5.1.2 The application shall be used from web browsers.
+5.1.3 The application shall be used from mobile browsers .
 
-## 4.3 Response time
-4.3.1 Any API call shall be finished at most 2 seconds.
+## 5.2 Maintainability
+5.2.1 The system shall store the data daily.
+5.2.2 The system shall be able to be restored with a stored data.
+5.2.3 The application shall be available 7/24.
 
-## 4.4 Documentation
-4.4.1 All API calls shall be documented using Swagger.
+## 5.3 Response time
+5.3.1 Any API call shall be finished at most 2 seconds.
 
-## 4.5 Deployment
-4.5.1 Deployments shall be made in times where user activities are lowest.
-4.5.2 Deployments shall be made with continous integration.
+## 5.4 Documentation
+5.4.1 All API calls shall be documented using Swagger.
 
-## 4.6 Development environment
-4.6.1 There shall be a development environment for the application.
+## 5.5 Deployment
+5.5.1 Deployments shall be made in times where user activities are lowest.
+5.5.2 Deployments shall be made with continuous integration.
 
-## 4.7 Security
-4.7.1 All password data shall be stored in hashed format.
-4.7.2 Information of users shall be stored properly regarding KVKK.
+## 5.6 Development environment
+5.6.1 There shall be a development environment for the application.
+
+## 5.7 Security
+5.7.1 All password data shall be stored in hashed format.
+5.7.2 Information of users shall be stored properly regarding KVKK.
