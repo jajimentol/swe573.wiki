@@ -22,3 +22,6 @@ This is a GitHub repository for SWE573 course. You may find any assignments and 
 
 # Week 5 - Project Planning and Diagrams
 ### [Project Plan & Diagrams](https://github.com/jajimentol/swe573/wiki/Project-Planning-and-Diagrams)
+
+# Final Project Repo
+### [Final Project](https://github.com/jajimentol/573-Final-Project)
